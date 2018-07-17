@@ -34,3 +34,9 @@ Welcome to the sct_testing_management wiki!
 - `t2`: Cord dark, CSF bright. Example of file names: t2/t2.nii.gz, dmri/b0_moco_mean.nii.gz. [Example images](https://github.com/neuropoly/sct_testing_management/issues/39)
 - `t2s`: Cord dark, CSF bright, Grey matter visible. Example of file names: mt/mt1, mt/mt0, gre, t2s. [Example images](https://github.com/neuropoly/sct_testing_management/issues/40) 
 - `dwi`: Diffusion-weighted imaging. Cord bright, no other tissue visible. Example of file names: dmri/dwi_moco_mean.nii.gz. [Example images](https://github.com/neuropoly/sct_testing_management/issues/41)
+
+# How to compress from .nii to .nii.gz
+
+~~~
+gzip -f FILENAME
+~~~
