@@ -40,3 +40,8 @@ Welcome to the sct_testing_management wiki!
 ~~~
 gzip -f FILENAME
 ~~~
+
+If you are converting using dcm2niix, here is the thing to do to get nii.gz:
+~~~
+ dcm2niix -z
+~~~
